@@ -1,13 +1,13 @@
-a = int(input("Enter number 1 "))
-b = int(input("Enter number 2 "))
-gcd = 1
-while a > 0 and b > 0:
-    if a > b:
-        a = a % b
+num1= int(input("Enter first number:"))
+num2= int(input("Enter second number:"))
+gcd=1
+while num1>0 and num2>0:
+    if num1>num2:
+        num1=num1%num2
     else:
-        b = b % a
-    if a == 0:
-        gcd = b
+        num2=num2%num1
+    if num1==0:
+        gcd=num2
     else:
-        gcd = a
+        gcd=num1
 print(gcd)

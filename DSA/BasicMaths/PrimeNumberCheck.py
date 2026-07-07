@@ -1,14 +1,13 @@
 from math import sqrt
-
-number = int(input("Enter a number"))
-i = 2
+number = int(input("Enter a number:"))
 count = 0
-while i <= sqrt(number):
-    if number % i == 0:
-        count += 1
-        if number // i != i:
-            count += 1
-    i += 1
+i=1
+while(i<=sqrt(number)):
+    if number%i == 0:
+        count=count+1
+        if number//i != i:
+            count=count+1
+    i=i+1
 if count == 2:
     print("The number is a prime number")
 else:

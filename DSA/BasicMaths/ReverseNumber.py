@@ -1,8 +1,7 @@
-num = int(input("Enter a number"))
-n = num
-rev = 0
-while(num>0):
-    digit = num%10
-    num=num//10
-    rev = rev*10+digit
-print(f"The reverse of the number {n} is {rev}")
+number = int(input("Enter a number:"))
+reverse = 0
+while(number >0):
+    digit = number%10
+    number = number//10
+    reverse = reverse*10 + digit
+print(reverse)
